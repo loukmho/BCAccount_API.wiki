@@ -339,8 +339,7 @@ type ListInvCreditCard struct {
     }
 }
 ```
-### API
-### 1.SearchArInvoiceByKeyword
+### 2.SearchArInvoiceByKeyword
 #### Type GET endpoint = http://localhost:8002/arinvoices?keyword=CDO-601110-000
 #### Reponse
 ```
