@@ -6,8 +6,8 @@
 
 ## 1.BCArDeposit	    ตารางรับเงินมัดจำ	
 ## Field	            Data Type	            คำอธิบาย**
-RowOrder	        int	Identity Field
-DocNo	            varchar(20)	            เลขที่ใบมัดจำ
+### RowOrder	        int	Identity Field
+### DocNo	            varchar(20)	            เลขที่ใบมัดจำ
 DocDate	            datetime	            วันที่ใบมัดจำ
 TaxDate	            datetime	            วันที่ลงภาษี
 TaxType	            int	                    ประเภทภาษี 0=แยกนอก 1= รวมใน 2=ภาษีอัตราศูนย์
