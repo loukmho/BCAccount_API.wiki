@@ -198,7 +198,7 @@ type ListInvCreditCard struct {
 }
 ```	
 ### API
-### 1.InsertAndEditArInvoice
+### 1.1.InsertAndEditArInvoice
 #### Type POST endpoint = http://localhost:8002/arinvoice
 #### Request
 ```
@@ -504,7 +504,7 @@ Response
     }
 }
 ```
-### 2.SearchArInvoiceByDocNo
+### 1.2.SearchArInvoiceByDocNo
 #### Type GET endpoint = http://localhost:8002/arinvoice?docno=CDO-600107-0001
 #### Reponse
 ```
@@ -643,7 +643,7 @@ Response
     }
 }
 ```
-### 3.SearchArInvoiceByKeyword
+### 1.3.SearchArInvoiceByKeyword
 #### Type GET endpoint = http://localhost:8002/arinvoices?keyword=CDO-601110-000
 #### Reponse
 ```
@@ -784,7 +784,7 @@ Response
     ]
 }
 ```
-## 1.BCArDeposit รับเงินมัดจำ
+## 2.BCArDeposit รับเงินมัดจำ
 ### Model
 ```
 type ArDeposit struct {
@@ -902,5 +902,108 @@ type ListDepCreditCard struct {
 	CreditType     string  `json:"credit_type" db:"CreditType"`
 	ConfirmNo      string  `json:"confirm_no" db:"ConfirmNo"`
 	ChargeAmount   float64 `json:"charge_amount" db:"ChargeAmount"`
+}
+```
+### API
+### 2.1.InsertAndEditArDeposit
+#### Type POST endpoint = http://localhost:8002/ardeposit
+#### Request
+```
+{
+  "doc_no":"AIP-5911-00841",
+  "doc_date":"2018/04/06",
+  "credit_day":10,
+  "tax_type":0,
+  "tax_rate":0,
+  "ar_code":"อ-3129",
+  "sale_code":"56163",
+  "total_amount":12000,
+  "ref_no":"S01-ROV6104-0001",
+  "sum_cash_amount":0,
+  "sum_chq_amount":0,
+  "sum_credit_amount":0,
+  "sum_bank_amount":12000,
+  "user_code":"somrod",
+  "credit_type":"Master",
+  "confirm_no":"1124",
+  "credit_ref_no":"6769",
+  "bank_code":"BBL",
+  "bank_branch_code":"01",
+  "bank_ref_no":"123456789",
+  "credit_ref_no":"55555"
+}
+```
+Reponse
+```
+{
+    "status": "success",
+    "data": {
+        "row_order": 0,
+        "doc_no": "AIP-5911-00841",
+        "doc_date": "2018/04/06",
+        "tax_type": 0,
+        "source": 7,
+        "save_from": 5,
+        "tax_no": "AIP-5911-00841",
+        "tax_date": "2018/04/06",
+        "book_code": "41",
+        "ar_code": "อ-3129",
+        "ar_name": "",
+        "sale_code": "56163",
+        "sale_name": "",
+        "depart_code": "",
+        "credit_day": 10,
+        "due_date": "2018-05-07",
+        "tax_rate": 7,
+        "is_confirm": 0,
+        "my_description": "",
+        "before_tax_amount": 11160,
+        "tax_amount": 840,
+        "total_amount": 12000,
+        "sum_of_w_tax": 0,
+        "net_amount": 12000,
+        "bill_balance": 12000,
+        "other_income": 0,
+        "other_expense": 0,
+        "excess_amount_1": 0,
+        "excess_amount_2": 0,
+        "charge_amount": 0,
+        "change_amount": 0,
+        "ref_no": "S01-ROV6104-0001",
+        "currency_code": "",
+        "exchange_rate": 1,
+        "sum_cash_amount": 0,
+        "sum_chq_amount": 0,
+        "sum_credit_amount": 0,
+        "sum_bank_amount": 12000,
+        "gl_format": "D01",
+        "gl_start_posting": 0,
+        "is_post_gl": 0,
+        "is_cancel": 0,
+        "is_return_money": 0,
+        "allocate_code": "",
+        "project_code": "",
+        "bill_group": "",
+        "recur_name": "",
+        "confirm_code": "",
+        "confirm_date_time": "",
+        "cancel_code": "",
+        "cancel_date_time": "",
+        "creator_code": "somrod",
+        "create_date_time": "",
+        "last_editor_code": "",
+        "last_edit_date_t": "",
+        "user_code": "somrod",
+        "credit_type": "Master",
+        "confirm_no": "1124",
+        "credit_ref_no": "55555",
+        "bank_code": "BBL",
+        "bank_branch_code": "01",
+        "bank_ref_no": "123456789",
+        "trans_bank_date": "2018/04/06",
+        "ref_date": "",
+        "cdcs": null,
+        "chqs": null
+    }
 }
 ```
