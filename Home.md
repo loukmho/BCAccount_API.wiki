@@ -201,8 +201,8 @@ type ListInvCreditCard struct {
 ```	
 ### API
 ### 1.SearchArInvoiceByDocNo
-Type GET endpoint = http://localhost:8002/arinvoice?docno=CDO-600107-0001
-Reponse
+#### Type GET endpoint = http://localhost:8002/arinvoice?docno=CDO-600107-0001
+#### Reponse
 ```
 {
     "status": "success",
