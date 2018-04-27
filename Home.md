@@ -6,7 +6,7 @@
 
 ## 1.BCArDeposit	    ตารางรับเงินมัดจำ
 	
-## Field	            Data Type	            คำอธิบาย
+## Field          Data Type               คำอธิบาย
 ```
 RowOrder	        int	Identity Field
 ```
