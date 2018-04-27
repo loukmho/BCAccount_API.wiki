@@ -1,10 +1,11 @@
-# Welcome to the BCAccount_API
+# BCAccount_API
 
-# **Data Dict**
+# Data Dict
 
-## **Module Sale**
+## Module Sale
 
-## 1.BCArDeposit	    ตารางรับเงินมัดจำ	
+## 1.BCArDeposit	    ตารางรับเงินมัดจำ
+	
 ## Field	            Data Type	            คำอธิบาย**
  1.RowOrder	        int	Identity Field
  2.DocNo	            varchar(20)	            เลขที่ใบมัดจำ
