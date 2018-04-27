@@ -645,7 +645,7 @@ Response
     }
 }
 ```
-### 2.SearchArInvoiceByKeyword
+### 3.SearchArInvoiceByKeyword
 #### Type GET endpoint = http://localhost:8002/arinvoices?keyword=CDO-601110-000
 #### Reponse
 ```
