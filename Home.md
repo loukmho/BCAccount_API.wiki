@@ -5,12 +5,12 @@
 ## Module Sale
 
 ## 1.BCArDeposit	    ตารางรับเงินมัดจำ
-	
+
+```	
 ## Field          Data Type               คำอธิบาย
-```
+
 RowOrder	        int	Identity Field
 DocNo	            varchar(20)	            เลขที่ใบมัดจำ
-```
 DocDate	            datetime	            วันที่ใบมัดจำ
 TaxDate	            datetime	            วันที่ลงภาษี
 TaxType	            int	                    ประเภทภาษี 0=แยกนอก 1= รวมใน 2=ภาษีอัตราศูนย์
@@ -61,7 +61,7 @@ CreatorCode	        varchar(10)	            รหัสผู้สร้าง
 CreateDateTime	    datetime	            วันเวลาสร้างเอกสาร
 LastEditorCode	    varchar(10)	            รหัสผู้แก้ไขเอกสารล่าสุด
 LastEditDateT	    datetime	            วันเวลาแก้ไขเอกสารล่าสุด
-		
+```		
 **2.BCOutPutTax	    ตารางภาษีขาย**	
 SaveFrom	        int	                    บันทึกข้อมูลจาก 0=เงินมัดจำจ่าย 1=ซื้อสินค้า 2=ส่งคืนสินค้า 3=เพิ่มหนี้ 4=จ่ายชำระหนี้ 5=จ่ายเงินอื่นๆ 6=GL
 DocNo	            varchar(20)	            เลขที่เอกสาร
