@@ -7,63 +7,63 @@
 ## 1.BCArDeposit	    ตารางรับเงินมัดจำ
 
 ```	
-## Field          Data Type               คำอธิบาย
+## Field            Data Type               คำอธิบาย
 
-RowOrder	        int	Identity Field
+RowOrder	    int	Identity Field
 DocNo	            varchar(20)	            เลขที่ใบมัดจำ
 DocDate	            datetime	            วันที่ใบมัดจำ
 TaxDate	            datetime	            วันที่ลงภาษี
 TaxType	            int	                    ประเภทภาษี 0=แยกนอก 1= รวมใน 2=ภาษีอัตราศูนย์
 TaxNo	            varchar(20)	            เลขที่ใบมัดจำ
 ArCode	            varchar(20)	            รหัสลูกค้า
-ArName	            varchar(255)	        ชื่อลูกค้า
-DepartCode	        varchar(10)	            รหัสแผนก
-CreditDay	        int	                    เครดิตของลูกค้า
+ArName	            varchar(255)	    ชื่อลูกค้า
+DepartCode	    varchar(10)	            รหัสแผนก
+CreditDay	    int	                    เครดิตของลูกค้า
 DueDate	            datetime	            วันที่ครบกำหนดเครดิต
-SaleCode	        varchar(20)	            รหัสพนักงานขาย
-SaleName	        varchar(255)	        ชื่อพนักงานขาย
-TaxRate	            money	                อัตราภาษี 7%
-IsConfirm	        int	                    สถานะอนุมัติ 0= ไม่ได้ถูกอนุมัติหรืออ้างอิง 1=ถูกอนุมัติหรืออ้างอิงไปแล้ว
-MyDescription	    varchar(255)	        หมายเหตุของเอกสาร
-BeforeTaxAmount	    money	                มูลค่าก่อนภาษี
-TaxAmount	        money	                มูลภาษี
-TotalAmount	        money	                มูลค่าทั้งหมด
-SumOfWTax	        money	                ยอดภาษีหัก ณ ที่จ่าย
-NetAmount	        money	                มูลค่าสุทธิ
-BillBalance	        money	                ยอดคงเหลือตัดมัดจำ
-OtherIncome	        money	                รายได้อื่นๆ เพื่อให้ลงบัญชีได้
-OtherExpense	    money	                ค่าใช้จ่ายอื่นๆ
-ExcessAmount1	    money	                เงินเกินใบเสร็จรับ
-ExcessAmount2	    money	                ยอดเงินเกินที่พัดไว้นำมาหักในใบเสร็จ
-ChargeAmount	    money	                ยอด Charge บัตรเครดิต
-ChangeAmount	    money	                ยอดเงินทอน
-RefNo	            money	                อ้างอิงเอกสารใบสั่งขาย/สั่งจอง
-CurrencyCode	    money	                รหัสสกุลเงิน
-ExchangeRate	    money	                อัตราแลกเปลี่ยนเงินตรา
-SumCashAmount	    money	                ยอดเงินสดรับ
-SumChqAmount	    money	                ยอดเช็ครับ
-SumCreditAmount 	money	                ยอดบัตรเครดิต
-SumBankAmount 	    money	                ยอดเงินโอน
-GLFormat	        varchar(5)	            รูปแบบการเชื่อม GL
+SaleCode	    varchar(20)	            รหัสพนักงานขาย
+SaleName	    varchar(255)	    ชื่อพนักงานขาย
+TaxRate	            money	            อัตราภาษี 7%
+IsConfirm	    int	                    สถานะอนุมัติ 0= ไม่ได้ถูกอนุมัติหรืออ้างอิง 1=ถูกอนุมัติหรืออ้างอิงไปแล้ว
+MyDescription	    varchar(255)	    หมายเหตุของเอกสาร
+BeforeTaxAmount	    money	            มูลค่าก่อนภาษี
+TaxAmount	    money	            มูลภาษี
+TotalAmount	    money	            มูลค่าทั้งหมด
+SumOfWTax	    money	            ยอดภาษีหัก ณ ที่จ่าย
+NetAmount	    money	            มูลค่าสุทธิ
+BillBalance	    money	            ยอดคงเหลือตัดมัดจำ
+OtherIncome	    money	            รายได้อื่นๆ เพื่อให้ลงบัญชีได้
+OtherExpense	    money	            ค่าใช้จ่ายอื่นๆ
+ExcessAmount1	    money	            เงินเกินใบเสร็จรับ
+ExcessAmount2	    money	            ยอดเงินเกินที่พัดไว้นำมาหักในใบเสร็จ
+ChargeAmount	    money	            ยอด Charge บัตรเครดิต
+ChangeAmount	    money	            ยอดเงินทอน
+RefNo	            money	            อ้างอิงเอกสารใบสั่งขาย/สั่งจอง
+CurrencyCode	    money	            รหัสสกุลเงิน
+ExchangeRate	    money	            อัตราแลกเปลี่ยนเงินตรา
+SumCashAmount	    money	            ยอดเงินสดรับ
+SumChqAmount	    money	            ยอดเช็ครับ
+SumCreditAmount     money	            ยอดบัตรเครดิต
+SumBankAmount 	    money	            ยอดเงินโอน
+GLFormat	    varchar(5)	            รูปแบบการเชื่อม GL
 GLStartPosting	    int	
-IsPostGL	        int	                    0= ยังไม่ผ่านรายการ 1= ผ่านรายการแล้ว
-IsCancel	        int	                    0= ยังไม่ยกเลิก 1= ยกเลิก
+IsPostGL	    int	                    0= ยังไม่ผ่านรายการ 1= ผ่านรายการแล้ว
+IsCancel	    int	                    0= ยังไม่ยกเลิก 1= ยกเลิก
 IsReturnMoney	    int	                    สถานะการนำไปลดหนี้คืนเงินมัดจำ
 AllocateCode	    varchar(10)	            รหัสการจัดสรร
-ProjectCode	        varchar(10)	            รหัสโครงการ
-BillGroup	        varchar(10)	            กลุ่มของบิล/ภาษี
-RecurName	        varchar(40)	            บันทึกเป็น Recur
-ConfirmCode	        varchar(10)	            รหัสผู้อนุมัติ
+ProjectCode	    varchar(10)	            รหัสโครงการ
+BillGroup	    varchar(10)	            กลุ่มของบิล/ภาษี
+RecurName	    varchar(40)	            บันทึกเป็น Recur
+ConfirmCode	    varchar(10)	            รหัสผู้อนุมัติ
 ConfirmDateTime	    datetime	            วันเวลาอนุมัติ
-CancelCode	        varchar(10)	            รหัสผู้ยกเลิกเอกสาร
+CancelCode	    varchar(10)	            รหัสผู้ยกเลิกเอกสาร
 CancelDateTime	    datetime	            วันเวลายกเลิกเอกสาร
-CreatorCode	        varchar(10)	            รหัสผู้สร้างเอกสาร
+CreatorCode	    varchar(10)	            รหัสผู้สร้างเอกสาร
 CreateDateTime	    datetime	            วันเวลาสร้างเอกสาร
 LastEditorCode	    varchar(10)	            รหัสผู้แก้ไขเอกสารล่าสุด
 LastEditDateT	    datetime	            วันเวลาแก้ไขเอกสารล่าสุด
 ```		
-**2.BCOutPutTax	    ตารางภาษีขาย**	
-SaveFrom	        int	                    บันทึกข้อมูลจาก 0=เงินมัดจำจ่าย 1=ซื้อสินค้า 2=ส่งคืนสินค้า 3=เพิ่มหนี้ 4=จ่ายชำระหนี้ 5=จ่ายเงินอื่นๆ 6=GL
+## 2.BCOutPutTax	    ตารางภาษีขาย	
+SaveFrom	    int	                    บันทึกข้อมูลจาก 0=เงินมัดจำจ่าย 1=ซื้อสินค้า 2=ส่งคืนสินค้า 3=เพิ่มหนี้ 4=จ่ายชำระหนี้ 5=จ่ายเงินอื่นๆ 6=GL
 DocNo	            varchar(20)	            เลขที่เอกสาร
 BookCode	        varchar(15)	            รหัสสมุดรายวัน
 Source	            int	                    ที่มาตอนที่โอน(มาจากระบบไหน) กำหนดไว้ให้มีค่า 6
