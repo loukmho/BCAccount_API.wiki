@@ -4,8 +4,8 @@
 
 ## **Module Sale**
 
-##1.BCArDeposit	    ตารางรับเงินมัดจำ	
-##Field	            Data Type	            คำอธิบาย**
+## 1.BCArDeposit	    ตารางรับเงินมัดจำ	
+## Field	            Data Type	            คำอธิบาย**
 RowOrder	        int	Identity Field
 DocNo	            varchar(20)	            เลขที่ใบมัดจำ
 DocDate	            datetime	            วันที่ใบมัดจำ
